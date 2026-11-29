@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.anderseen-digital/easymcp-chagpt-shopify-connector",
+  "title": "EasyMCP",
+  "description": "Manage a Shopify store from ChatGPT or Claude: products, collections, pages, blogs, themes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://easymcp.net",
+  "repository": {
+    "url": "https://github.com/anderseen-digital/easymcp-chagpt-shopify-connector",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easymcp.net/mcp-shopify.ashx"
+    }
+  ]
+}

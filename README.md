@@ -1,25 +1,49 @@
-# EASYMCP — ChatGPT Connector for Shopify
+# EasyMCP: Shopify connector for ChatGPT and Claude
 
-Connect ChatGPT to your Shopify store. Describe any change — it goes live in seconds.
+EasyMCP is a Shopify app that lets you manage your store by chat. It works in ChatGPT, and also in Claude, Cursor and other MCP clients.
 
-## What it does
+- Website: https://easymcp.net
+- MCP endpoint: `https://easymcp.net/mcp-shopify.ashx` (streamable HTTP, OAuth)
+- Setup guide: https://easymcp.net/setup
 
-- Edit themes, layouts and colours in plain language
-- Create landing pages and blog posts
-- Rewrite product descriptions in bulk
-- Update navigation, banners and collections
+EasyMCP is made by Anderseen OÜ, Estonia. It is a third-party app and is not affiliated with OpenAI, Google or Shopify.
 
-No code. No developer. No drag-and-drop.
+## What you can do
 
-## Install
+- Update many products at once: descriptions, and price changes by collection
+- Create collections and assign products
+- Write pages and blog posts, and generate images
+- Edit your theme. Changes go to a theme draft. EasyMCP never publishes live; you publish in Shopify admin
+- Connect Google Search Console and GA4 to see what searches and pages bring traffic
+- Move a WordPress site to Shopify, with SEO redirects
+- Use the built-in Shopify guides
 
-👉 [easymcp.net](https://easymcp.net) — free 30-day trial, from €3.90/month
+## Price
 
-## MCP Registry
+$3.90 per month, with a 30-day free trial. Billed through Shopify. Free on development stores. It works with the free ChatGPT plan.
 
-Listed on the official MCP Registry:
-`io.github.anderseen-digital/easymcp-chagpt-shopify-connector`
+## Set up in ChatGPT
 
-## License
+1. Install EasyMCP from the Shopify App Store.
+2. In ChatGPT open Plugins, then Add, then Add custom MCP server.
+3. Name: `EasyMCP`. URL: `https://easymcp.net/mcp-shopify.ashx`. Authentication: OAuth.
+4. Tick "I understand and want to continue", then choose "Create as a plugin".
+5. Click Connect EasyMCP, enter your store address (`your-store.myshopify.com`) and click Allow.
+6. Test with: `With EasyMCP, list my themes.`
 
-MIT
+Full steps with pictures: https://easymcp.net/setup
+
+## Safety
+
+- ChatGPT usually asks before it changes or deletes something. Read the request before you approve.
+- EasyMCP cannot restore deleted items.
+- To disconnect, remove the plugin under Connected apps in ChatGPT, or uninstall the app in Shopify.
+
+## Links
+
+- Contact: https://easymcp.net/contact.aspx
+- Privacy: https://easymcp.net/privacy.aspx
+- Terms: https://easymcp.net/terms.aspx
+- Security: [SECURITY.md](SECURITY.md)
+
+This repository holds documentation only. The server code is not published here.
